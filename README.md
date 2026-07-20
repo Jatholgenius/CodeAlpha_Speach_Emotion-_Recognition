@@ -1,0 +1,2 @@
+# CodeAlpha_Speach_Emotion-_Recognition
+Emption_recognition_from speach data
